@@ -1,0 +1,3 @@
+# OBRIGATORIO para 108MP: sem esta prop o cameraserver arredonda o JPEG
+# 12000x9000 para 1920x1440 (roundBuffer). Com ela, bypass para priv-app.
+persist.vendor.camera.privapp.list=com.android.camera
